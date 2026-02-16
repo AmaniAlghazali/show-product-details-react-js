@@ -1,0 +1,42 @@
+.logo {
+  height: 50px;
+  width: auto;
+}
+
+.nav-link {
+  font-weight: 500;
+  margin: 0 8px;
+  color: #333 !important;
+}
+
+.nav-link:hover {
+  color: #f0ad4e !important; /* Bootstrap warning color */
+}
+/**************************************** */
+.carousel-items img{
+  height: 80vh;
+}
+.products img{
+  width: 250px;
+  height: 250px;
+  border-radius: 25px;
+}
+
+.product img{
+  width: 400px;
+  height: 400px;
+}
+
+.products h2{
+  font-size: 18px;
+  color: rgb(152, 151, 151);
+}
+
+.products p{
+  font-size: 14px;
+  color: rgb(152, 151, 151);
+}
+
+.links{
+  text-decoration: none;
+}
